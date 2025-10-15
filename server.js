@@ -1,5 +1,5 @@
 const http = require('http');
-const PORT = process.env.PORT || 3000;
+console.log("Server running on port 3000 - CI/CD test");
 
 const server = http.createServer((req, res) => {
   res.end('Hello World from Node.js App!');
